@@ -1,65 +1,71 @@
-* {
+*{
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+    text-decoration: none;
 }
 
-body {
+.body{
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-    background-color: white;
-    color: black;
+    background-color: #ffffff;
+    color: #1a1a1a;
     line-height: 1.6;
-
 }
 
-/*Navigation*/
-nav {
-    background-color: white;
-    border : 1px solid red;
+/* Navigation */
+nav{
+    background-color: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
     position: sticky;
     top: 0;
     z-index: 100;
+    padding: 20px 0;
 }
-.nav-container{
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 auto;
-    display: flex;
-    align-items:center;
-}
-.logo{
-    font-size:24px ;
-    font-weight: 700;
-    color: blueviolet;
 
+.nav-container{
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 auto;
+display: flex;
+justify-content: space-between;
+align-items: center;
 }
+
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: #6366f1;
+}
+
 .nav-link{
     list-style: none;
     display: flex;
-    gap:40px;
+    gap: 40px;
     align-items: center;
-
 }
+
 .nav-link li{
-    border: 1px solid black;
+    
     padding: 0px 10px;
-
 }
+
 .nav-link li a{
-    color: black;
+    color: #1a1a1a;
     font-weight: 500;
     transition: color 0.3s ease;
+}
 
+.nav-link li a:hover{
+    color: #6366f1;
+   
 }
-.nav- link li:hover{
-    background-color: blueviolet;
-    border-bottom: 2px solid blueviolet;
-    padding-bottom: 5px;
 
+.nav-link a.active{
+    color: #6366f1;
+     border-bottom: 2px solid #6366f1;
+    padding: 5px;
 }
-.nav-link a :active{
-    color: blueviolet;
-}
+
 .hero{
     max-width: 1200px;
     margin: 0 auto;
@@ -69,49 +75,63 @@ nav {
     flex-direction: column;
     align-items: center;
     gap: 30px;
-
 }
+
 .hero h1{
     font-size: 56px;
     font-weight: 700;
-    color: black;
     line-height: 1.2;
+    color: #1a1a1a;
 }
+
 .hero p{
     font-size: 20px;
-    color: gray;
+    color: #666666;
     max-width: 600px;
-
 }
+
 .hero-btn{
-    display: flex;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
-}
-.btn{
-    padding: 14px 32px;
-    font-size: 16px;
-    font-weight: 600;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
+    display: flex;
 
 }
-.btn-get-started{
-    background-color: blueviolet;
-    color: white;
-} 
-.btn-get-started:hover{
-    background-color: darkviolet;
-    transform: translateY(-2px);
+
+.btn{
+    padding: 14px 32px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
 }
+
+.btn-btn-getstarted{
+    background-color: #6366f1;
+    color: #ffffff;
+    padding: 14px 32px;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn-btn-getstarted:hover{
+background-color: #4f46e5;
+transform: translateY(-2px);
+}
+
 .btn-learn-more{
-    background-color: white;
-    color: black;
-    border: 2px solid white;
+   padding: 14px 32px;
+   border: none;
+   border-radius: 8px;
+   font-size: 16px;
+   font-weight: 600;
+   cursor: pointer;
+   transition: all 0.3s ease;
+   transition: translateY(-2px);
 }
+
 .btn-learn-more:hover{
-    background-color:white;
+    background-color: #e5e7eb;
 }
